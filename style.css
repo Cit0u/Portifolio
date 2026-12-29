@@ -449,24 +449,6 @@ ol {
   color: var(--text-muted);
 }
 
-/* Placeholders (visíveis e fáceis de localizar) */
-.placeholder-tag {
-  display: inline-block;
-  margin-bottom: 0.65rem;
-  padding: 0.25rem 0.6rem;
-  border: 1px dashed var(--accent);
-  border-radius: 4px;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: var(--accent);
-}
-
-.placeholder-inline {
-  color: var(--accent);
-  font-weight: 500;
-}
-
 /* ==========================================================================
    3. Serviços (lista editorial com linhas finas)
    ========================================================================== */
